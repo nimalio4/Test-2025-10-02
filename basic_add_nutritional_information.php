@@ -1,4 +1,4 @@
-<?php 
+<?php //added via git bash
 require('make_secure.php'); 
 require_once './classes/BasicProduct.class.php';
 require_once './classes/Functions.class.php';
